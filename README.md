@@ -1,6 +1,6 @@
 # Prompt Optimization Changes Everything
 
-Demo code for the YouTube video **"Prompt Optimization Changes Everything"**.
+Demo code for the YouTube video **["Prompt Optimization Changes Everything"](https://youtu.be/gKts3gteyqE)**.
 
 ## The Experiment
 
