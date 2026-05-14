@@ -1,0 +1,46 @@
+{
+  "traces": [],
+  "train": [],
+  "demos": [
+    {
+      "augmented": true,
+      "message": "how to talk with an operator?",
+      "intent": "contact_human_agent"
+    },
+    {
+      "augmented": true,
+      "message": "can  uhelp me canceling order 24592",
+      "intent": "cancel_order"
+    },
+    {
+      "augmented": true,
+      "message": "help recovering the password of my profile",
+      "intent": "recover_password"
+    },
+    {
+      "message": "what do i need to do to change to the gold account",
+      "intent": "switch_account"
+    }
+  ],
+  "signature": {
+    "instructions": "Classify a customer support message into one of the predefined intents.",
+    "fields": [
+      {
+        "prefix": "Message:",
+        "description": "customer support message"
+      },
+      {
+        "prefix": "Intent:",
+        "description": "the intent label"
+      }
+    ]
+  },
+  "lm": null,
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.13",
+      "dspy": "3.2.1",
+      "cloudpickle": "3.1"
+    }
+  }
+}
